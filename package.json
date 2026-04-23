@@ -1,0 +1,40 @@
+{
+  "name": "ts-cost-ledger",
+  "version": "1.0.0",
+  "description": "Track, aggregate, and budget API/LLM token costs across projects with time-windowed reporting and budget alerts",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "jest --coverage",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "cost",
+    "ledger",
+    "budget",
+    "llm",
+    "token",
+    "usage",
+    "tracking",
+    "billing",
+    "aggregate",
+    "typescript"
+  ],
+  "author": "AVA-ANT-ICONIC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ava-avant-iconic/ts-cost-ledger"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
